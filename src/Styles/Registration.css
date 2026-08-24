@@ -1,0 +1,146 @@
+.registration-page {
+  background-color: var(--background-gray);
+  padding: 60px 20px;
+}
+
+.registration-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: var(--white);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.registration-header {
+  background-color: var(--grey);
+  text-align: center;
+  padding: 55px 20px;
+  margin-bottom: 45px;
+}
+
+.registration-header h1 {
+  color: var(--heading-blue);
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.heading-line {
+  width: 180px;
+  height: 3px;
+  background-color: var(--hover-red);
+  margin: 15px auto 0;
+}
+
+.registration-form {
+  padding: 0 15px;
+}
+
+.form-row {
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.form-label {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--black);
+  padding-right: 25px;
+}
+
+.form-label span {
+  color: var(--hover-red);
+}
+
+.form-row > .col-md-9 {
+  padding-left: 30px;
+}
+
+.form-control,
+.form-select {
+  min-height: 48px;
+  font-size: 16px;
+  border: 1px solid #d5dce5;
+  border-radius: 5px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--button-red);
+  box-shadow: 0 0 0 0.15rem rgba(187, 48, 58, 0.15);
+}
+
+.register-button-row {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.register-btn {
+  background-color: var(--button-red);
+  color: var(--white);
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  background-color: var(--button-dark-red);
+}
+
+@media (max-width: 767px) {
+  .registration-page {
+    padding: 30px 15px;
+  }
+
+  .registration-card {
+    padding: 20px;
+  }
+
+  .registration-header {
+    padding: 40px 15px;
+  }
+
+  .registration-header h1 {
+    font-size: 32px;
+  }
+
+  .form-label {
+    margin-bottom: 8px;
+    padding-right: 0;
+  }
+
+  .form-row {
+    margin-bottom: 18px;
+  }
+
+  .form-row > .col-md-9 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .registration-page {
+    padding: 20px 10px;
+  }
+
+  .registration-card {
+    padding: 15px;
+  }
+
+  .registration-header {
+    padding: 30px 10px;
+    margin-bottom: 30px;
+  }
+
+  .registration-header h1 {
+    font-size: 28px;
+  }
+
+  .registration-form {
+    padding: 0;
+  }
+}
