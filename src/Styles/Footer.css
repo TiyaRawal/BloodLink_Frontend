@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+
+.bloodlink-footer {
+  background-color: var(--theme-red);
+  color: var(--white);
+  margin-top: 60px;
+  width: 100%;
+}
+
+.footer-row {
+  width: 90%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 45px 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer-item {
+  width: 25%;
+  padding: 0 20px;
+}
+
+.footer-column h3 {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0 0 25px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 17px;
+}
+
+.footer-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 16px;
+  display: inline-block;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: var(--white);
+  transition: width 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--grey);
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+.footer-column img {
+  max-width: 230px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.footer-column p {
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 390px;
+  margin: 0 0 35px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 30px;
+}
+
+.footer-social a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  background-color: var(--dark-theme-red);
+  text-align: center;
+  padding: 14px 15px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 17px;
+  color: var(--grey);
+}
+
+/* 2 columns */
+@media (max-width: 1100px) {
+  .footer-item {
+    width: 50%;
+  }
+}
+
+/* 1 column */
+@media (max-width: 700px) {
+  .footer-item {
+    width: 100%;
+  }
+
+  .footer-column {
+    text-align: center;
+  }
+
+  .footer-column p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 575px) {
+  .footer-row {
+    width: 94%;
+    padding: 40px 0;
+  }
+
+  .footer-item {
+    padding: 0 10px;
+  }
+
+  .footer-bottom p {
+    font-size: 14px;
+  }
+}

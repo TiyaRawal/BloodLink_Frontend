@@ -1,0 +1,26 @@
+:root {
+  --theme-red: #A3131D;
+  --dark-theme-red: #810F17;
+
+  --button-red:#BB303A;
+  --button-dark-red:#AC3033;
+
+  --black: #000000;
+  --white: #FFFFFF;
+  --grey:#FAF9FB;
+  --blue:#337AB7;
+
+  --heading-color: #343A40;
+  --heading-blue:#3E3F5E;
+
+  --hover-gray:#ECECEC;
+  --hover-red:#E6041A;
+  --hover-blue:#BFDEFF;
+  --hover-text-blue:#337AB7;
+
+  --background-gray:#FAF9FB;
+  --background-blue:#D2E3FB;
+
+  --text-color-light-black:#333333;
+  --text-color-grey:#818181;
+}
