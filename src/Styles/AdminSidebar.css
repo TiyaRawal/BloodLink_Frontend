@@ -1,0 +1,96 @@
+.admin-sidebar {
+  width: 280px;
+  height: 650px;
+  background-color: var(--dark-theme-red);
+  color: var(--white);
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.admin-sidebar::-webkit-scrollbar {
+  display: none;
+}
+
+.admin-sidebar-header {
+  padding: 25px 20px;
+  text-align: center;
+  background-color: var(--dark-theme-red);
+}
+
+.admin-sidebar-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.admin-sidebar .accordion-item {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #94333A;
+}
+
+.admin-menu-link {
+  display: block;
+  color: var(--white);
+  text-decoration: none;
+  padding: 15px 20px;
+  font-size: 16px;
+}
+
+.admin-menu-link i,
+.admin-sidebar .accordion-button i {
+  width: 25px;
+  margin-right: 10px;
+}
+
+.admin-menu-link:hover {
+  background-color: var(--theme-red);
+  color: var(--white);
+}
+
+.admin-sidebar .accordion-button {
+  background-color: transparent;
+  color: var(--white);
+  padding: 15px 20px;
+  font-size: 16px;
+  box-shadow: none;
+}
+
+.admin-sidebar .accordion-button:hover {
+  background-color: var(--theme-red);
+  color: var(--white);
+}
+
+.admin-sidebar .accordion-button:not(.collapsed) {
+  background-color: var(--dark-theme-red);
+  color: var(--white);
+}
+
+.admin-sidebar .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+
+.admin-sidebar .accordion-body {
+  padding: 0;
+  background-color: var(--dark-theme-red);
+}
+
+.admin-sidebar .accordion-body a {
+  display: block;
+  color: var(--white);
+  text-decoration: none;
+  padding: 12px 20px 12px 55px;
+  font-size: 15px;
+}
+
+.admin-sidebar .accordion-body a:hover {
+  background-color: var(--theme-red);
+  color: var(--white);
+}
+
+@media (max-width: 767px) {
+  .admin-sidebar {
+    width: 100%;
+    height: 600px;
+  }
+}
