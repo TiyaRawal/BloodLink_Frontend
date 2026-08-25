@@ -44,27 +44,6 @@
   text-decoration: none;
   font-size: 16px;
   display: inline-block;
-  position: relative;
-  transition: color 0.3s ease;
-}
-
-.footer-links a::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -5px;
-  width: 0;
-  height: 2px;
-  background-color: var(--white);
-  transition: width 0.3s ease;
-}
-
-.footer-links a:hover {
-  color: var(--grey);
-}
-
-.footer-links a:hover::after {
-  width: 100%;
 }
 
 .footer-column img {

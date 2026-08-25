@@ -47,7 +47,7 @@ function Footer() {
           <div className="footer-column">
             <img src="/Images/logo.png" alt="BloodLink Logo" />
             <p>Blood Links is a platform that helps to streamline blood donation and blood request which puts the power to save a life in the palm of your hand.</p>
-            <div className="footer-social">
+            <div className="footer-social ">
               <a href="#" aria-label="Facebook"><i className="fab fa-facebook-f"></i></a>
               <a href="#" aria-label="Twitter"><i className="fab fa-twitter"></i></a>
               <a href="#" aria-label="Dribbble"><i className="fab fa-dribbble"></i></a>

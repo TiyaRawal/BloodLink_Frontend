@@ -1,0 +1,66 @@
+.register-btn,
+.forgot-btn {
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.register-btn:hover,
+.forgot-btn:hover {
+  background-color: var(--button-red);
+}
+
+.form-control,
+.form-select {
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--button-red);
+  box-shadow:
+    0 0 0 1px var(--button-red),
+    0 0 0 2px var(--hover-blue);
+}
+
+.footer-links a {
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+.footer-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: var(--white);
+  transition: width 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--grey);
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+.navbar .dropdown-menu {
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  transform: scaleY(0);
+  transform-origin: center;
+  transition: transform 0.4s ease-out, opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.navbar .dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: scaleY(1);
+}
+
+.navbar .dropdown-item {
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+

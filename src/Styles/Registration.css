@@ -65,29 +65,19 @@
   border-radius: 5px;
 }
 
-.form-control:focus,
-.form-select:focus {
-  border-color: var(--button-red);
-  box-shadow: 0 0 0 0.15rem rgba(187, 48, 58, 0.15);
-}
-
 .register-button-row {
   text-align: center;
   margin-top: 30px;
 }
 
 .register-btn {
-  background-color: var(--button-red);
+  background-color: var(--button-dark-red);
   color: var(--white);
   border: none;
   padding: 10px 25px;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
-}
-
-.register-btn:hover {
-  background-color: var(--button-dark-red);
 }
 
 @media (max-width: 767px) {
