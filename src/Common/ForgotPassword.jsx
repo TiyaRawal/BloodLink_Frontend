@@ -33,7 +33,7 @@ function ForgotPassword() {
         </form>
 
         <div className="back-to-login">
-          <a href="#">Back to Login</a>
+          <a href="">Back to Login</a>
         </div>
 
       </div>

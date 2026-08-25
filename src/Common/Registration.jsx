@@ -23,7 +23,7 @@ function Registration() {
                 </div>
 
                 <div className="col-md-4">
-                  <input type="text" className="form-control" placeholder="Mid Name"/>
+                  <input type="text" className="form-control" placeholder="Middle Name"/>
                 </div>
 
                 <div className="col-md-4">
@@ -45,7 +45,7 @@ function Registration() {
             <label className="col-md-3 form-label"> Phone Number <span>*</span></label>
 
             <div className="col-md-9">
-              <input type="tel" className="form-control" placeholder="Enter Phone"/>
+              <input type="tel" className="form-control" placeholder="Enter Phone Number"/>
             </div>
           </div>
 
@@ -137,7 +137,6 @@ function Registration() {
           </div>
         </form>
       </div>
-      <Footer/>
     </div>
     
   );
